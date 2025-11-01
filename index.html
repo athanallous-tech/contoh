@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dino Quiz Run</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Menu Awal -->
+    <div id="home-screen" class="screen active">
+      <h1>Dino Quiz Run</h1>
+      <button id="start-btn">Start Game</button>
+      <button id="char-btn">Pilih Karakter</button>
+    </div>
+
+    <!-- Pilih Karakter -->
+    <div id="character-screen" class="screen">
+      <h2>Pilih Karakter</h2>
+      <div id="characters">
+        <button class="char" data-char="red">🦖 Merah</button>
+        <button class="char" data-char="green">🦕 Hijau</button>
+        <button class="char" data-char="blue">🦎 Biru</button>
+      </div>
+      <button id="back-home">Kembali</button>
+    </div>
+
+    <!-- Game -->
+    <div id="game-screen" class="screen">
+      <canvas id="gameCanvas" width="800" height="300"></canvas>
+      <div id="hud">
+        <span id="score">Score: 0</span>
+        <span id="highscore">Highscore: 0</span>
+        <div class="controls">
+          <button id="pause-btn">⏸️</button>
+          <button id="restart-btn">🔁</button>
+          <button id="home-btn">🏠</button>
+        </div>
+      </div>
+      <button id="jump-btn" class="mobile-only">Jump</button>
+    </div>
+
+    <!-- Kuis -->
+    <div id="quiz-screen" class="screen">
+      <h2>Jawab pertanyaan untuk lanjut!</h2>
+      <p id="question"></p>
+      <input type="text" id="answer" placeholder="Jawabanmu..." />
+      <button id="submit-answer">Kirim</button>
+    </div>
+
+    <!-- Game Over -->
+    <div id="gameover-screen" class="screen">
+      <h1>Game Over!</h1>
+      <p id="final-score"></p>
+      <button id="restart-game">Restart</button>
+      <button id="home-from-over">Home</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
